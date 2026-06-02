@@ -1,0 +1,34 @@
+.button {
+  color: #fff;
+  cursor: pointer;
+  font-size: 1.5rem;
+  border-radius: 8px;
+  padding: 8px 20px;
+  font-weight: 500;
+  transition: 0.3s ease;
+  background-color: hsl(196 90% 35%);
+}
+.button:hover {
+  background-color: hsl(196 90% 25%);
+}
+.button--white {
+  color: hsl(196 90% 35%);
+  background-color: #fff;
+  border: 1px solid hsl(196 90% 35%);
+}
+.button--white:hover {
+  color: #fff;
+}
+.button--100 {
+  width: 100%;
+  display: block;
+  text-align: center;
+}
+.button--m10 {
+  margin-bottom: 10px;
+}
+.button--center {
+  display: block;
+  width: max-content;
+  margin: 0 auto;
+}

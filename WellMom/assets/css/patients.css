@@ -1,0 +1,30 @@
+.patients {
+  padding-block: 30px 100px;
+  background: linear-gradient(to bottom, #fff, hsla(196, 100%, 78%, 0.1));
+}
+@media screen and (max-width: 768px) {
+  .patients {
+    padding-block: 40px;
+  }
+}
+.patients__table {
+  width: 100%;
+  font-size: 1.6rem;
+}
+.patients__table th {
+  width: 20%;
+  height: 50px;
+  text-align: left;
+}
+.patients__table td {
+  width: 20%;
+  height: 60px;
+  text-align: left;
+}
+.patients__content {
+  padding: 20px;
+  margin-top: 40px;
+  border-radius: 20px;
+  background-color: #fff;
+  border: 1px solid hsl(215 16% 47% / 0.3);
+}

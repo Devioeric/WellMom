@@ -1,0 +1,62 @@
+.records {
+  padding-block: 30px 100px;
+  background: linear-gradient(to bottom, #fff, hsla(196, 100%, 78%, 0.1));
+}
+@media screen and (max-width: 768px) {
+  .records {
+    padding-block: 40px;
+  }
+}
+.record__patient {
+  margin-block: 30px;
+}
+.record__select {
+  width: 100%;
+  height: 50px;
+  max-width: 300px;
+  font-size: 1.6rem;
+  border-radius: 10px;
+  padding-inline: 10px;
+  border: 1px solid hsl(215 16% 47% / 0.3);
+  font-family: "Poppins", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+.records__wrap:not(:last-child) {
+  margin-bottom: 50px;
+}
+.records__table-wrap {
+  overflow-x: auto;
+}
+.records__table {
+  width: 100%;
+  min-width: 850px;
+  margin-top: 10px;
+  background-color: #fff;
+  border-collapse: collapse;
+  border-top: 1px solid hsl(215 16% 47% / 0.3);
+  border-left: 1px solid hsl(215 16% 47% / 0.3);
+  border-right: 1px solid hsl(215 16% 47% / 0.3);
+}
+
+.records__table--4 {
+  margin-top: 20px;
+}
+.records__table--4 th,
+.records__table--4 td{
+  width: 25% !important;
+}
+.records__table tr {
+  border-bottom: 1px solid hsl(215 16% 47% / 0.3);
+}
+.records__table th {
+  width: 20%;
+  height: 50px;
+  font-size: 1.6rem;
+  padding-block: 10px;
+}
+.records__table td {
+  width: 20%;
+  height: 40px;
+  font-size: 1.4rem;
+  text-align: center;
+  padding-block: 10px;
+}

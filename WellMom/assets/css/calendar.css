@@ -1,0 +1,40 @@
+.calendar {
+  padding-block: 30px 100px;
+  background: linear-gradient(to bottom, #fff, hsla(196, 100%, 78%, 0.1));
+}
+.calendar table {
+  width: 100% !important;
+}
+.calendar td {
+  font-size: 1.6rem;
+}
+.calendar th {
+  font-size: 1.6rem;
+}
+.calendar .fc-scrollgrid.fc-scrollgrid-liquid {
+  height: 500px !important;
+}
+.calendar .fc-day-past .fc-daygrid-day-number {
+  opacity: 0.3;
+}
+.calendar .fc-day-today {
+  color: #fff !important;
+  background-color: hsl(196 90% 35%) !important;
+}
+.calendar .fc-event-end {
+  background-color: rgba(215,215,215) !important;
+}
+.calendar-wrap {
+  margin-top: 40px;
+}
+.calendar .fc-button.fc-button-primary {
+  font-size: 1.6rem;
+}
+@media screen and (max-width: 767px) {
+  .calendar .fc-event-title {
+    display: none;
+  }
+}
+.calendar .fc-view-harness.fc-view-harness-active {
+  height: 600px !important;
+}

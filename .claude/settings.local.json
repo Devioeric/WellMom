@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem -Path \"c:\\\\www\" -Recurse -Force | Select-Object -Property FullName | ForEach-Object { $_.FullName })",
+      "PowerShell(Get-ChildItem -Path \"c:\\\\www\\\\WellMom\\\\assets\\\\css\" -File | ForEach-Object { $_.FullName })",
+      "PowerShell(Get-ChildItem -Path \"c:\\\\www\\\\WellMom\\\\assets\\\\js\" -File | ForEach-Object { $_.FullName })",
+      "PowerShell(Get-ChildItem -Path \"c:\\\\www\\\\WellMom\\\\assets\\\\img\" -File | ForEach-Object { $_.FullName })",
+      "Bash(composer --version)",
+      "Bash(php --version)",
+      "Bash(php -r \"echo 'OpenSSL: ' . \\(extension_loaded\\('openssl'\\) ? 'yes' : 'no'\\) . PHP_EOL; echo 'MySQLi: ' . \\(extension_loaded\\('mysqli'\\) ? 'yes' : 'no'\\) . PHP_EOL; echo 'mbstring: ' . \\(extension_loaded\\('mbstring'\\) ? 'yes' : 'no'\\) . PHP_EOL;\")",
+      "Bash(composer install *)",
+      "Bash(php -r \"echo bin2hex\\(random_bytes\\(32\\)\\);\")",
+      "Bash(php vendor/bin/psalm --no-cache)",
+      "Bash(php -l src/Security/SessionManager.php)",
+      "Bash(php -l src/Security/CSRF.php)",
+      "Bash(php -l src/Security/Auth.php)",
+      "Bash(php -l src/Security/Encryption.php)",
+      "Bash(php -l src/Security/RateLimiter.php)"
+    ]
+  }
+}

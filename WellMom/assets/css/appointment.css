@@ -1,0 +1,153 @@
+.appointment {
+  padding-block: 30px 100px;
+  background: linear-gradient(to bottom, #fff, hsla(196, 100%, 78%, 0.1));
+}
+@media screen and (max-width: 768px) {
+  .appointment {
+    padding-block: 40px;
+  }
+}
+.appointment__filter {
+  gap: 2%;
+  display: grid;
+  margin-block: 40px;
+  grid-template-columns: 33% 33%;
+}
+.appointment__filter-wrap {
+  gap: 10px;
+  display: flex;
+  align-items: center;
+}
+.appointment__select {
+  width: 100%;
+  height: 50px;
+  font-size: 1.6rem;
+  border-radius: 5px;
+  padding-inline: 10px;
+  border: 1px solid hsl(215 16% 47% / 0.2);
+}
+.appointment__list {
+  gap: 20px;
+  display: flex;
+  flex-direction: column;
+}
+.appointment__item {
+  gap: 20px;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  border-radius: 10px;
+  align-items: center;
+  background-color: #fff;
+  padding: 40px 20px 20px;
+  justify-content: space-between;
+  border: 1px solid hsl(215 16% 47% / 0.3);
+}
+@media screen and (max-width: 768px) {
+  .appointment__item {
+    align-items: baseline;
+    flex-direction: column;
+  }
+}
+.appointment__status {
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 10px;
+  position: absolute;
+  background-color: hsl(42, 94%, 48%);
+}
+.appointment__status--cancelled {
+  background-color: hsl(0, 100%, 50%);
+}
+.appointment__status--completed {
+  background-color: hsl(196 90% 25%);
+}
+.appointment__status--rescheduled {
+  background-color: hsl(301, 96%, 19%);
+}
+.appointment__status--noshow {
+  background-color: hsl(210, 2%, 34%);
+}
+.appointment__status--inprogress {
+  background-color: hsl(120, 100%, 50%);
+}
+.appointment__status-tag {
+  display: block;
+  font-size: 1rem;
+  padding: 2px 5px;
+  margin-top: 10px;
+  width: max-content;
+  border-radius: 10px;
+  background-color: hsl(195, 13%, 88%);
+}
+.appointment__service {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+.appointment__doctor {
+  font-weight: 400;
+  font-size: 1.6rem;
+  margin-bottom: 3px;
+  color: hsl(215 16% 47%);
+}
+.appointment__sched {
+  font-weight: 400;
+  font-size: 1.4rem;
+  color: hsl(215 16% 47% / 0.6);
+}
+.appointment__empty {
+  padding-block: 30px 60px;
+}
+.appointment__details-text {
+  margin-top: 40px;
+}
+.appointment__details-text > p {
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+}
+.appointment__table {
+  width: 100%;
+}
+.appointment__table th {
+  padding: 10px;
+  font-size: 1.5rem;
+}
+.appointment__table td {
+  padding: 10px;
+  font-size: 1.5rem;
+}
+.appointment__table button {
+  font-size: 1rem;
+  width: 100%;
+}
+.appointment__actions {
+  border-left: none;
+  border-top: none;
+  border-right: none;
+}
+
+.status-upcoming {
+  background-color: #e0f4ff; /* light blue */
+}
+.status-rescheduled {
+  background-color: #fff5e0; /* light orange */
+}
+.status-in_progress {
+  background-color: #f0ffe0; /* light green */
+}
+.status-cancelled {
+  background-color: #ffe0e0; /* light red */
+}
+.status-no_show {
+  background-color: #f2e0ff; /* light purple */
+}
+.status-completed {
+  background-color: #e0ffe8; /* light mint */
+}
+
+.appointment__special {
+  display: flex;
+  margin-top: 50px;
+  justify-content: center;
+}

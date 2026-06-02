@@ -1,0 +1,153 @@
+.form {
+  position: relative;
+  padding-block: 40px 100px;
+  background: linear-gradient(to bottom, #fff, hsla(196, 100%, 78%, 0.1));
+}
+@media screen and (max-width: 768px) {
+  .form {
+    padding-block: 50px;
+  }
+  
+}
+.form__container {
+  max-width: calc(500px + 8%) !important;
+}
+.form__content {
+  position: relative;
+  padding: 40px 30px;
+  border-radius: 15px;
+  background-color: #fff;
+  box-shadow: 0 3px 10px hsl(215 16% 47% / 0.1);
+}
+.form__form {
+  margin-top: 40px;
+}
+.form__item {
+  margin-bottom: 20px;
+}
+.form__item--flex {
+  gap: 10px;
+  display: flex;
+}
+.form__item--remember {
+  gap: 10px;
+  display: flex;
+  align-items: center;
+}
+.form__label {
+  display: block;
+  font-weight: 500;
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+.form__label--nm {
+  margin-bottom: 0;
+}
+.form__input,
+.form__item select {
+  width: 100%;
+  height: 50px;
+  cursor: pointer;
+  font-size: 1.6rem;
+  border-radius: 5px;
+  padding-inline: 10px;
+  border: 1px solid hsl(215 16% 47% / 0.2);
+}
+.form__item textarea {
+  width: 100%;
+  resize: none;
+  height: 100px;
+  padding: 10px;
+  font-size: 1.6rem;
+  border-radius: 5px;
+  border: 1px solid hsl(215 16% 47% / 0.2);
+}
+.form__input::placeholder {
+  font-size: 1.6rem;
+  color: hsl(215 16% 47% / 0.5);
+  font-family: "Poppins", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+.form__link {
+  display: block;
+  margin-top: 10px;
+  font-size: 1.2rem;
+  color: hsl(196 90% 35%);
+}
+.form__note {
+  margin-top: 20px;
+  font-size: 1.4rem;
+  text-align: center;
+  color: hsl(215 16% 47%);
+}
+.form__note a {
+  color: hsl(196 90% 35%);
+}
+.form__alert {
+  display: none;
+  padding: 15px 10px;
+  font-size: 1.6rem;
+  margin-block: 20px;
+  border-radius: 10px;
+  background-color: hsl(111, 85%, 55%, 0.3);
+}
+.form__alert--error {
+  background-color: hsl(0, 100%, 50%, 0.3);
+}
+.show {
+  display: block;
+}
+.form__close {
+  top: 20px;
+  right: 20px;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  cursor: pointer;
+  font-size: 2rem;
+  font-weight: 700;
+  border-radius: 5px;
+  position: absolute;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid hsl(215 16% 47% / 0.3);
+}
+.form__form--grid {
+  gap: 50px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+@media screen and (max-width: 767px) {
+  .form__form--grid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+.form__register {
+  max-width: calc(800px + 8%) !important;
+}
+.form__form-register {
+  gap: 20px;
+}
+.form__form-register .form__item {
+  margin-bottom: 0;
+}
+.form__validation {
+  color: red;
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+.form__user-management {
+  gap: 10px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+.form__input-flex {
+  gap: 10px;
+  display: flex;
+}
+.form__label--required::after {
+  content: '*';
+  color: red;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-left: 5px;
+}

@@ -1,0 +1,71 @@
+.payment {
+  padding-block: 30px 100px;
+  background: linear-gradient(to bottom, #fff, hsla(196, 100%, 78%, 0.1));
+}
+@media screen and (max-width: 768px) {
+  .payment {
+    padding-block: 40px;
+  }
+}
+.payment__content {
+  padding: 20px;
+  margin-top: 40px;
+  border-radius: 20px;
+  background-color: #fff;
+  border: 1px solid hsl(215 16% 47% / 0.3);
+  box-shadow: 0 3px 10px hsl(215 16% 47% / 0.1);
+}
+.payment__content-list {
+  gap: 20px;
+  display: grid;
+  margin-block: 40px;
+  grid-template-columns: repeat(3, 1fr);
+}
+@media screen and (max-width: 768px) {
+  .payment__content-list {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+.payment__content-item {
+  padding: 20px;
+  border-radius: 20px;
+  border: 1px solid hsl(215 16% 47% / 0.3);
+  box-shadow: 0 2px 5px hsl(215 16% 47% / 0.1);
+}
+.payment__label {
+  font-size: 1.8rem;
+  color: hsl(215 16% 47%);
+}
+.payment__number {
+  font-size: 3rem;
+}
+.payment__date {
+  font-size: 1.2rem;
+  color: hsl(215 16% 47%);
+}
+.payment__table {
+  width: 100%;
+  min-width: 850px;
+  font-size: 1.6rem;
+}
+.payment__table th {
+  height: 60px;
+  width: 20%;
+  text-align: left;
+}
+.payment__table td {
+  height: 60px;
+  width: 20%;
+}
+.payment__invoice {
+  gap: 10px;
+  display: grid;
+  align-items: center;
+  grid-template-columns: repeat(5, 1fr);
+}
+.payment__invoice .form__item {
+  margin-bottom: 0;
+}
+.payment__recent {
+  overflow-x: auto;
+}

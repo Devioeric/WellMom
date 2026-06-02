@@ -1,0 +1,178 @@
+/* assets/css/styles.css */
+@import url('../assets/css/container.css');
+@import url('../assets/css/appointment.css');
+@import url('../assets/css/user.css');
+@import url('../assets/css/button.css');
+@import url('../assets/css/dashboard.css');
+@import url('../assets/css/footer.css');
+@import url('../assets/css/form.css');
+@import url('../assets/css/home.css');
+@import url('../assets/css/messages.css');
+@import url('../assets/css/modal.css');
+@import url('../assets/css/navigation.css');
+@import url('../assets/css/patients.css');
+@import url('../assets/css/payment.css');
+@import url('../assets/css/pregnancy.css');
+@import url('../assets/css/profile.css');
+@import url('../assets/css/records.css');
+@import url('../assets/css/title.css');
+@import url('../assets/css/announcements.css');
+@import url('../assets/css/calendar.css');
+@import url('../assets/css/report.css');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+ul {
+  list-style-type: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul,
+ol,
+div {
+  margin: 0;
+  padding: 0;
+}
+
+button {
+  border: none;
+  cursor: pointer;
+  font-family: "Poppins", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+html {
+  color: #000;
+  font-size: 10px;
+  scroll-behavior: smooth;
+  font-family: "Poppins", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-feature-settings: normal;
+}
+
+main {
+  padding-top: 90px;
+  position: relative;
+}
+
+.regular {
+  font-weight: 400;
+}
+
+.error-message,
+.success-message,
+.reset-message {
+  display: none;
+}
+
+.error-message.show,
+.success-message.show,
+.reset-message.show {
+  display: block;
+}
+
+/* Text */
+.text {
+  font-size: 1.6rem;
+  line-height: 1.5em;
+  text-align: center;
+  letter-spacing: 0.04em;
+  color: hsl(215 16% 47%);
+}
+.text--left {
+  text-align: left;
+}
+.text--white {
+  color: #fff;
+}
+
+.text--big {
+  font-size: 1.8rem;
+  line-height: 1.5em;
+}
+.about,
+.contact-block,
+.services {
+  padding-block: 30px 100px;
+  background: linear-gradient(to bottom, #fff, hsla(196, 100%, 78%, 0.1));
+}
+.about__values::before {
+  content: "•";
+  margin-right: 10px;
+}
+
+.about__section {
+  margin-top: 30px;
+}
+
+.service__bullet::before {
+  content: "•";
+  margin-right: 10px;
+}
+
+.services__section {
+  margin-top: 40px;
+  scroll-margin-top: 100px;
+}
+.contact-form {
+  width: 49%;
+}
+@media screen and (max-width: 768px) {
+  .contact-form{
+    width: 100%;
+  }
+}
+.clinic__info {
+  width: 49%;
+}
+@media screen and (max-width: 768px) {
+  .clinic__info {
+    width: 100%;
+  }
+}
+.contact__container {
+  display: flex;
+  gap: 2%;
+}
+
+.contactInfo__list {
+  margin: 10px 0 10px 0;
+  display: flex;
+  padding: 20px 15px;
+  border-radius: 15px;
+  flex-direction: column;
+  background-color: #fff;
+  border: 1px solid hsl(215 16% 47% / 0.1);
+  box-shadow: 0 3px 10px hsl(215 16% 47% / 0.1);
+}
+
+.contactInfo__item {
+  margin-top: -10px;
+  font-size: 1.4rem;
+  line-height: 1.3em;
+  color: hsl(0, 0%, 0%);
+}
+
+.contactInfo__label {
+  margin-left: 15px;
+  font-weight: 700;
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+  letter-spacing: 0.04em;
+}
+
+.contactInfo__text {
+  margin-left: 15px;
+  font-size: 1.4rem;
+  line-height: 1.3em;
+  color: hsl(215 16% 47%);
+}
+.contact__container {
+  margin-top: 40px;
+}

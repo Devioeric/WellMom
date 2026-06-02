@@ -1,0 +1,9 @@
+Options -Indexes
+
+<FilesMatch "\.(sql|log)$">
+    Require all denied
+</FilesMatch>
+
+<Files "db.php">
+    Require all denied
+</Files>

@@ -1,0 +1,176 @@
+.dashboard {
+  padding-block: 30px 100px;
+  background: linear-gradient(to bottom, #fff, hsla(196, 100%, 78%, 0.1));
+}
+@media screen and (max-width: 768px) {
+  .dashboard {
+    padding-block: 40px;
+  }
+}
+.dashboard__header {
+  gap: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+@media screen and (max-width: 1100px) {
+  .dashboard__header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+.dashboard__list {
+  gap: 20px;
+  display: grid;
+  margin-block: 20px;
+  grid-template-columns: repeat(3, 1fr);
+}
+@media screen and (max-width: 1200px) {
+  .dashboard__list {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+.dashboard__list--one {
+  grid-template-columns: repeat(1, 1fr);
+}
+.dashboard__list--two {
+  grid-template-columns: repeat(2, 1fr);
+}
+@media screen and (max-width: 1200px) {
+  .dashboard__list--two {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+.dashboard__item {
+  padding: 20px;
+  border-radius: 10px;
+  background-color: #fff;
+  border: 1px solid hsl(215 16% 47% / 0.3);
+}
+.dashboard__item-header {
+  display: flex;
+  margin-bottom: 20px;
+  align-items: center;
+  justify-content: space-between;
+}
+.dashboard__item-link {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  border-radius: 10px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid hsl(215 16% 47% / 0.3);
+}
+.dashboard__next-label {
+  font-size: 2rem;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+.dashboard__next-doctor {
+  display: flex;
+  font-size: 1.6rem;
+  font-weight: 400;
+  color: hsl(215 16% 47%);
+  margin-bottom: 3px;
+  flex-direction: column;
+}
+.dashboard__next-sched {
+  width: 30%;
+  display: flex;
+  font-size: 1.4rem;
+  font-weight: 400;
+  flex-direction: column;
+  color: hsl(215 16% 47% / 0.5);
+}
+.dashboard__next-empty {
+  font-size: 1.6rem;
+}
+.dashboard__result {
+  gap: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+}
+.dashboard__result:not(:last-child) {
+  margin-bottom: 10px;
+}
+.dashboard__result-name {
+  font-size: 1.2rem;
+  color: hsl(215 16% 47%);
+}
+.dashboard__result-type {
+  font-size: 1.6rem;
+  font-weight: 500;
+  color: #000;
+  margin-bottom: 5px;
+}
+.dashboard__result-status {
+  padding: 2px 5px;
+  font-size: 1.2rem;
+  border-radius: 20px;
+  border: 1px solid hsl(215 16% 47% / 0.5);
+}
+.dashboard__result-payment {
+  gap: 20px;
+  display: flex;
+  align-items: center;
+}
+.dashboard__pregnancy-progress {
+  height: 15px;
+  margin-top: 10px;
+}
+.dashboard__progress-bar {
+  background-color: hsl(196 90% 35%);
+}
+.dashboard__progress-button {
+  margin-top: 30px;
+  text-align: center;
+}
+.dashboard__announcements {
+  font-size: 1.6rem !important;
+}
+.dashboard__announcements-content {
+  margin-bottom: 0 !important;
+}
+.dashboard__announcements-info {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid hsl(215 16% 47% / 0.3);
+}
+.dashboard__next-appointment {
+  gap: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+.dashboard__next-appointment:not(:last-child) {
+  margin-bottom: 10px;
+}
+.dashboard__next-label {
+  width: 30%;
+}
+.dashboard__next-doctor {
+  width: 30%;
+}
+.dashboard__item-info--chart {
+  width: 100%;
+  max-height: 350px;
+  height: 100%;
+}
+.dashboard__list--flex {
+  gap: 2%;
+  display: flex;
+}
+.dashboard__list--flex .dashboard__item {
+  width: 49%;
+}
+@media screen and (max-width: 1400px) {
+  .dashboard__list--flex {
+    gap: 20px;
+    flex-direction: column;
+  }
+  .dashboard__list--flex .dashboard__item {
+    width: 100%;
+  }
+}

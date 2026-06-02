@@ -1,0 +1,57 @@
+.profile {
+  padding-block: 30px 100px;
+  background: linear-gradient(to bottom, #fff, hsla(196, 100%, 78%, 0.1));
+}
+@media screen and (max-width: 768px) {
+  .profile {
+    padding-block: 40px;
+  }
+}
+.profile__content {
+  gap: 20px;
+  display: grid;
+  margin-top: 40px;
+  grid-template-columns: repeat(2, 1fr);
+}
+@media screen and (max-width: 1200px) {
+  .profile__content {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+.profile__wrap {
+  padding: 20px;
+  border-radius: 15px;
+  background-color: #fff;
+  border: 1px solid hsl(215 16% 47% / 0.3);
+}
+.profile__item:not(:last-child) {
+  margin-bottom: 10px;
+}
+.profile__label {
+  display: block;
+  font-size: 1.8rem;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+.profile__text {
+  font-size: 1.6rem;
+}
+.profile__button {
+  gap: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 30px;
+  justify-content: center;
+}
+.profile__item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+@media screen and (max-width: 400px) {
+  .profile__item {
+    gap: 10px;
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
